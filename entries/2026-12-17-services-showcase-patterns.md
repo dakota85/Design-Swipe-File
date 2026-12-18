@@ -20,6 +20,9 @@ images:
   - images/2026-12-17-services-showcase-08-cursor-gallery.jpg
   - images/2026-12-17-services-showcase-09-accordion.jpg
   - images/2026-12-17-services-showcase-10-photo-strip.jpg
+type: pattern
+verdict: reference
+summary: Ten ways to showcase services, with one still from each short motion video in the post.
 ---
 
 ## What it is

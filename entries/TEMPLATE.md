@@ -3,6 +3,9 @@ title: Short title
 url: https://example.com/page
 date: YYYY-MM-DD
 added_by: github-username
+type: pattern        # pattern | library | skill | palette | avoid
+verdict: reference   # recommended | reference | caution | avoid
+summary: One-line summary shown in INDEX.md (optional; falls back to the first sentence of "What it is").
 tags:
   - pricing
   - typography
